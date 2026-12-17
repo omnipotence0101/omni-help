@@ -1,0 +1,20 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ask in your own language.** Help is free and AI-assisted.
+        This discussion is public. Leave out passwords, tokens, private links, personal files and full logs.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like help with?
+      description: Name the app, what you tried and what happened. One sentence is enough to start.
+      placeholder: I opened a CSV in LibreOffice Calc and every row ended up in one column. How do I split it?
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: App version and operating system
+      description: Skip this if you’re unsure.
+      placeholder: LibreOffice 25.8 on Windows 11
