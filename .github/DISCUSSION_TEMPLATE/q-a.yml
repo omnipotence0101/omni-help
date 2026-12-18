@@ -4,12 +4,16 @@ body:
       value: |
         **Ask in any language.** Help is free and AI-assisted. You can also [look up a guide](https://helpbyomni.com/) or [browse earlier questions](https://helpbyomni.com/answers/).
 
-        **This discussion is public.** Use made-up examples. Remove personal details, private links, passwords, tokens and full logs.
+        **This discussion is public. Replies can take days.** For anything urgent or private, do not post here.
+
+        Never paste passwords, tokens, private links or full logs. Keep the error message as written, but replace private names and data with made-up ones. A few lines around the error are enough.
+
+        **Already shared a password or token?** Change the password or revoke the token now. Deleting the post is not enough.
   - type: textarea
     id: question
     attributes:
       label: What happened?
-      description: Name the app, what you tried and what you saw. One sentence is enough to start.
+      description: Name the app, what you tried and what happened. One sentence is enough to start.
       placeholder: I opened a CSV in LibreOffice Calc. The columns look right, but 007 became 7. How can I keep the zeros?
     validations:
       required: true
