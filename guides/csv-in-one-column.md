@@ -4,7 +4,9 @@ If a whole row appears in column A, check the separator in the import preview. I
 
 ## Try a small example
 
-Save these three lines in a plain text file named `example.csv`, or follow the same steps with a copy of your own file.
+[Try the sample in your browser](https://helpbyomni.com/guides/calc-csv/#csv-demo). Keep **Separator** set to **Comma** and switch **ID column type** from **Number** to **Text**. Watch the first ID change from `7` to `007`. The example uses built-in data and needs no upload.
+
+To follow along in Calc, save these three lines in a plain text file named `example.csv`, or follow the same steps with a copy of your own file.
 
 ```csv
 item_id,product,quantity
