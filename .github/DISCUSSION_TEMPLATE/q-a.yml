@@ -2,14 +2,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Ask in your own language.** Help is free and AI-assisted.
-        This discussion is public. Leave out passwords, tokens, private links, personal files and full logs.
+        **Ask in any language.** Help is free and AI-assisted. You can also [look up a guide](https://helpbyomni.com/) or [browse earlier questions](https://helpbyomni.com/answers/).
+
+        **This discussion is public.** Use made-up examples. Remove personal details, private links, passwords, tokens and full logs.
   - type: textarea
     id: question
     attributes:
-      label: What would you like help with?
-      description: Name the app, what you tried and what happened. One sentence is enough to start.
-      placeholder: I opened a CSV in LibreOffice Calc and every row ended up in one column. How do I split it?
+      label: What happened?
+      description: Name the app, what you tried and what you saw. One sentence is enough to start.
+      placeholder: I opened a CSV in LibreOffice Calc. The columns look right, but 007 became 7. How can I keep the zeros?
     validations:
       required: true
   - type: input
@@ -18,3 +19,9 @@ body:
       label: App version and operating system
       description: Skip this if you’re unsure.
       placeholder: LibreOffice 25.8 on Windows 11
+  - type: input
+    id: guide
+    attributes:
+      label: OMNI Help guide or step
+      description: For a correction, include the guide title or a public link to the step. Leave this blank for a new question.
+      placeholder: https://helpbyomni.com/guides/calc-csv/#step-3
